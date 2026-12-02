@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wajeeha Zahid – Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Bricolage+Grotesque:wght@700&family=DM+Mono&family=Sacramento&display=swap">
+<script>try{var _t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=_t}catch(e){}</script>
+<style>
+:root{color-scheme:dark;--bg:#1a1a1a;--card:#2e2e2e;--card2:#262626;--line:#4b5a14;--bd:#444;--tx:#fff;--mu:#d6d6d6;--ac:#c8f53c;--ac-tx:#c8f53c;--ac-ln:#c8f53c;--ink:#161616;--ico:#4f5c1d;--tile:rgba(255,255,255,.08);--slot:#8a8a8a;--ft:#3a3a3a;--ft-tx:#fff;--sh:0 14px 30px rgba(0,0,0,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f5f5ef;--card:#fff;--card2:#ecece3;--line:#b4c46a;--bd:#cfd1c2;--tx:#161616;--mu:#4a4a42;--slot:#6b6f60;--ac:#b6e327;--ac-tx:#4f6b00;--ac-ln:#6f9000;--ico:#3f4a17;--tile:rgba(22,22,22,.06);--ft:#ecece3;--ft-tx:#161616;--sh:0 14px 30px rgba(52,64,10,.16)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ac-ln);outline-offset:3px}
+.w{max-width:1320px;margin:0 auto;padding:0 40px}
+section{padding:70px 0}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.25;margin:34px 0 56px;font-weight:500}
+.ac{color:var(--ac-tx)}
+.c{text-align:center}
+/* asset slots */
+.slot{display:grid;place-items:center;border:1.5px dashed var(--slot);color:var(--slot);font-size:12px;text-align:center;padding:6px;background:rgba(128,128,128,.07);border-radius:inherit;overflow:hidden}
+.slot::after{content:attr(data-asset)}
+.slot.sm{padding:0;font-size:0}.slot.sm::after{content:none}
+/* dashed label */
+.lbl{display:inline-block;position:relative;border:1px dashed var(--slot);padding:11px 12px;font-size:20px;line-height:1.2;color:var(--tx)}
+.lbl::before{content:"";position:absolute;inset:-4px;pointer-events:none;background:linear-gradient(var(--ac-ln),var(--ac-ln)) 0 0/7px 7px,linear-gradient(var(--ac-ln),var(--ac-ln)) 100% 0/7px 7px,linear-gradient(var(--ac-ln),var(--ac-ln)) 0 100%/7px 7px,linear-gradient(var(--ac-ln),var(--ac-ln)) 100% 100%/7px 7px;background-repeat:no-repeat}
+.lbl.s{font-size:13px;padding:8px 10px}
+.btn{display:inline-flex;gap:8px;align-items:center;background:var(--ac);color:var(--ink);border-radius:999px;padding:10px 20px;font-size:16px}
+.btn.s{font-size:14px;padding:10px 18px;min-height:40px}
+/* nav + hero */
+nav .w{display:flex;align-items:center;justify-content:space-between;height:106px;max-width:none;padding:0 40px}
+nav ul{display:flex;gap:40px;list-style:none;margin:0;padding:0}
+nav li:first-child a{color:var(--ac-tx)}
+nav .r{display:flex;gap:10px;align-items:center}
+#theme{width:46px;height:46px;border-radius:50%;border:0;background:#4a4a4a;color:#fff;font-size:17px;cursor:pointer}
+@media(max-width:820px){nav ul{display:none}}
+.hero{position:relative;height:clamp(420px,48.6vw,700px);overflow:hidden;margin-top:-106px;padding-top:106px}
+.hero h1{position:absolute;left:0;right:0;top:32%;margin:0;text-align:center;font:700 clamp(80px,15vw,215px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em;background:linear-gradient(90deg,#fff 0,#fff 42%,#cfd2bd 56%,#a9ae8c 78%,#8d9470 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme="light"] .hero h1{background:linear-gradient(90deg,#111 0,#111 42%,#3a3d2a 56%,#5c6140 78%,#7b8160 100%);-webkit-background-clip:text;background-clip:text}
+.script{position:absolute;left:19%;top:24%;font:400 clamp(22px,2.6vw,38px) Sacramento,cursive;color:var(--ac-tx);z-index:3;white-space:nowrap;border:1px dashed var(--slot);padding:8px 10px;line-height:1.1}
+.script::before{content:"";position:absolute;inset:-4px;background:linear-gradient(var(--ac-ln),var(--ac-ln)) 0 0/7px 7px,linear-gradient(var(--ac-ln),var(--ac-ln)) 100% 0/7px 7px,linear-gradient(var(--ac-ln),var(--ac-ln)) 0 100%/7px 7px,linear-gradient(var(--ac-ln),var(--ac-ln)) 100% 100%/7px 7px;background-repeat:no-repeat}
+.hero .portrait{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:33%;height:70%;z-index:2;border-radius:0}
+.fl{position:absolute;width:76px;height:76px;border-radius:20px;filter:blur(1.5px);z-index:1;overflow:visible}
+.exp{position:absolute;right:5.5%;bottom:9%;text-align:right;z-index:3;font:700 28px "Bricolage Grotesque"}
+.exp small{display:block;font:400 14px "DM Sans";margin-top:4px}
+/* strip */
+.strip{background:linear-gradient(90deg,#26301f,var(--ac) 28%,var(--ac) 72%,#26301f);color:#161616;overflow:hidden;white-space:nowrap;padding:16px 0;font-size:20px}
+:root[data-theme="light"] .strip{background:linear-gradient(90deg,#e3ebbd,var(--ac) 28%,var(--ac) 72%,#e3ebbd)}
+.strip div{display:inline-block;animation:run 75s linear infinite}
+.strip span{margin:0 40px}.strip span:nth-child(even){margin:0;opacity:.5}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip div{animation:none}}
+/* services */
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;padding-left:8px}
+.sc{position:relative;background:linear-gradient(160deg,#333,var(--card));border:1px solid var(--line);border-radius:26px;padding:38px 40px 36px}
+:root[data-theme="light"] .sc{background:var(--card)}
+.sc::before{content:"";position:absolute;left:-9px;top:46px;width:10px;height:76px;background:var(--ac-ln);clip-path:polygon(0 0,100% 9%,100% 91%,0 100%)}
+.ico{width:60px;height:60px;border-radius:50%;background:var(--ico);margin-bottom:38px}
+.sc h3{margin:0 0 20px;font:500 24px "DM Sans"}.sc p{margin:0;font-size:16px;color:var(--mu)}
+/* about */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.disc{position:relative;aspect-ratio:1;max-width:500px;border-radius:50%;background:var(--ac)}
+.disc .slot{position:absolute;inset:0;border-radius:50%;background:transparent;color:#333;border-color:#555}
+.pill{position:absolute;z-index:2;font-size:14px;padding:6px 20px;border-radius:999px;background:var(--ac);color:#161616;transform:rotate(-8deg)}
+.pill.o{background:transparent;border:1px solid #161616;color:#161616}.pill.d{background:#1a1a1a;color:#ddd}
+.ab h2{margin:26px 0 28px}
+.ab p{margin:0 0 24px;font-size:18px;line-height:1.35}
+@media(max-width:820px){.ab{grid-template-columns:1fr;gap:40px}}
+/* tools */
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1120px;margin:0 auto}
+.tool{position:relative;display:flex;align-items:center;gap:20px;padding:40px;height:146px;background:linear-gradient(160deg,#333,var(--card));border:1px solid var(--line);border-radius:26px;overflow:hidden;font-size:30px;text-align:left}
+:root[data-theme="light"] .tool{background:var(--card)}
+.tool .ico{margin:0;flex:none}
+/* work */
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;border:1px solid var(--bd);border-radius:24px;padding:22px 30px 22px 22px;margin-bottom:20px;background:var(--card2)}
+.pj .slot{aspect-ratio:3/2;border-radius:16px}
+.pj.r .slot{order:2}
+.tag{display:inline-block;background:var(--ac);color:var(--ink);border-radius:999px;padding:3px 12px;font-size:12px;margin:0 4px 14px 0}
+.pj h3{margin:0 0 10px;font:500 26px/1.25 "DM Sans"}.pj p{margin:0 0 22px;font-size:15px;color:var(--mu)}
+.go{width:42px;height:42px;border-radius:50%;background:#555;display:grid;place-items:center;color:#fff;font-size:16px}
+@media(max-width:820px){.pj{grid-template-columns:1fr;gap:20px}.pj.r .slot{order:0}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.po{border:1px solid var(--bd);border-radius:20px;padding:22px 24px;background:var(--card2)}
+.po .slot{aspect-ratio:4/2.9;border-radius:14px;margin-bottom:22px}
+.po .f{display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:22px}
+/* journey */
+.ej{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;padding-left:8px}
+.ec{position:relative;border:1px solid var(--line);border-radius:12px;overflow:visible;background:var(--card)}
+.ec::before{content:"";position:absolute;left:-9px;top:20px;width:10px;height:50px;background:var(--ac-ln);clip-path:polygon(0 0,100% 12%,100% 88%,0 100%)}
+.ec .h{display:flex;align-items:center;gap:14px;padding:26px 30px 18px;font-size:18px;border-bottom:1px solid var(--bd);margin:0 20px;padding-left:10px}
+.ec .h .slot{width:42px;height:42px;border-radius:50%;background:var(--ico);border:0}
+.ec .h .slot.has{padding:10px}
+.ec .b{background:var(--card2);padding:22px 30px 26px;margin-top:18px;border-radius:0 0 12px 12px;font-size:14px;color:var(--mu);min-height:130px}
+.ec .b b{display:block;color:var(--tx);font-size:15px;margin:6px 0}.ec .b em{font-style:normal;color:var(--ac-tx)}
+/* board */
+.bd{background:radial-gradient(ellipse at 40% 40%,#1f6b52,#0f3f30);border:14px solid #5c2e10;border-radius:14px;padding:48px 56px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px 44px;min-height:520px}
+.nt{position:relative;padding:30px 26px;min-height:240px;color:#222;box-shadow:0 8px 14px rgba(0,0,0,.35);font:14px/1.6 "DM Mono",monospace}
+.nt::before{content:"";position:absolute;top:-14px;left:50%;width:46%;height:26px;transform:translateX(-50%) rotate(-1deg);background:rgba(255,255,255,.45)}
+.nt.y{background:repeating-linear-gradient(#f7e9a3 0 23px,#e6d78f 23px 24px)}.nt.g{background:#c3e8c2}.nt.b{background:#bdd9f4}.nt.p{background:#f6b5a6}
+.nt b{display:block;color:#b02f17;margin-top:14px}.nt small{display:block;font-size:12px;color:#444}
+@media(max-width:820px){.bd{grid-template-columns:1fr 1fr;padding:28px}}@media(max-width:520px){.bd{grid-template-columns:1fr}}
+/* contact */
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.cc{background:#333;border-radius:14px;padding:36px 26px 26px;font-size:16px}
+:root[data-theme="light"] .cc{background:var(--card)}
+.cc .slot{width:36px;height:36px;border-radius:8px;margin-bottom:24px}
+.slot.ico.has{background:var(--ico);padding:14px}
+.tool .slot.ico.has{background:var(--tile);padding:12px;border-radius:16px}
+/* light-mode definition for lime fills */
+:root[data-theme="light"] .btn,:root[data-theme="light"] .tag,:root[data-theme="light"] .pill:not(.o):not(.d),:root[data-theme="light"] .disc{box-shadow:inset 0 0 0 1px rgba(22,22,22,.14)}
+/* footer */
+.ft{background:var(--ft);color:var(--ft-tx);padding:16px 0;font-size:14px;line-height:1.5;border-top:1px solid var(--bd)}
+.ft .w{max-width:1320px}
+/* hover */
+.sc,.tool,.pj,.po,.ec,.cc,.nt,.btn,.go,.pill,nav a,.ico,.sc::before,.ec::before,.pj .slot,.po .slot,#theme{transition:transform .25s ease,border-color .25s,background .25s,color .25s,box-shadow .25s,height .25s}
+@media(hover:hover){
+nav ul a:hover{color:var(--ac-tx)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(200,245,60,.28)}
+#theme:hover{background:var(--ac);color:var(--ink);transform:rotate(60deg)}
+.sc:hover,.tool:hover,.ec:hover{transform:translateY(-6px);border-color:var(--ac-ln);box-shadow:var(--sh)}
+.sc:hover::before{height:110px}.ec:hover::before{height:70px}
+.sc:hover .ico,.tool:hover .ico{background:var(--ac);transform:scale(1.08)}
+.sc:hover .ico img{filter:brightness(0)}
+.tool:hover .slot.ico.has{background:color-mix(in srgb,var(--ac) 24%,transparent)}
+.pj:hover,.po:hover{border-color:var(--ac-ln);transform:translateY(-4px)}
+.pj:hover .slot,.po:hover .slot{transform:scale(1.03)}
+.pj .slot,.po .slot{transform-origin:center}
+.pj:hover .go,.po:hover .go,.go:hover{background:var(--ac);color:var(--ink);transform:rotate(45deg)}
+.pill:hover{transform:rotate(0)!important;background:var(--tx);color:var(--bg);z-index:5}
+.nt:hover{transform:rotate(-2deg) translateY(-8px) scale(1.04);box-shadow:0 18px 26px rgba(0,0,0,.45);z-index:2}
+.cc:hover{transform:translateY(-6px);background:var(--ac);color:var(--ink)}
+.cc:hover .slot{opacity:.9}
+.tag:hover{background:var(--tx);color:var(--bg)}
+.script:hover{transform:rotate(-3deg)}
+.fl:hover{filter:blur(0)}
+}
+.script,.fl{transition:transform .3s,filter .3s}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* auto-loaded assets */
+.slot.has{border:0;background:none;padding:0}.slot.has::after{content:none}
+.slot img{width:100%;height:100%;object-fit:cover;display:block;transition:filter .25s}
+.portrait img{object-fit:contain;object-position:bottom}.disc img,.sm img,.ico img{object-fit:contain}
+/* interactive header */
+html{scroll-padding-top:76px}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+nav .w{transition:height .3s}
+nav.scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--bd)}
+nav.scrolled .w{height:72px}
+nav li:first-child a{color:inherit}
+nav ul a{position:relative;padding:6px 0}
+nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--ac-ln);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav ul a:hover::after,nav ul a.active::after{transform:scaleX(1)}
+nav ul a.active{color:var(--ac-tx)}
+#prog{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--ac-ln)}
+#menu{display:none;width:46px;height:46px;border-radius:50%;border:0;background:#4a4a4a;color:#fff;font-size:20px;cursor:pointer}
+.hero{margin-top:0;padding-top:0}
+@media(max-width:820px){#menu{display:grid;place-items:center}nav .w{padding:0 20px;height:76px}nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:8px 20px 18px;border-bottom:1px solid var(--bd)}nav ul.open{display:flex}nav li a{display:block;padding:14px 0}nav li a::after{bottom:8px;width:40px}}
+[data-link]{cursor:pointer}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="w"><a href="#top">Wajeeha Zahid</a>
+<ul id="links"><li><a href="#top" class="active">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About Me</a></li><li><a href="#work">Case Studies</a></li><li><a href="#contact">Contact</a></li></ul>
+<div class="r"><button id="theme" aria-label="Toggle light and dark theme">☼</button><a class="btn" data-link="resume" href="#contact">Resume ↗</a><button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button></div></div><i id="prog"></i></nav>
+
+<header class="hero" id="top">
+<div class="fl slot sm" style="left:-14px;top:22%;transform:rotate(-12deg)" title="assets/icon-figma-floating.png" data-asset=""></div>
+<div class="fl slot sm" style="right:-14px;top:62%;transform:rotate(14deg)" title="assets/icon-illustrator-floating.png" data-asset=""></div>
+<div class="script">Ui Ux Design</div>
+<h1>Portfolio</h1>
+<div class="portrait slot" data-asset="assets/hero-portrait.png"></div>
+<div class="exp">+1 year<small>Experience</small></div>
+</header>
+<div class="strip" aria-hidden="true"><div class="mq"></div></div>
+
+<main>
+<section id="services"><div class="w">
+<span class="lbl">My Specialization</span>
+<h2><span class="ac">Services</span> I Provide</h2>
+<div class="g3">
+<div class="sc"><div class="ico slot sm" title="assets/icon-uiux.png"></div><h3>UI/UX Design</h3><p>I design user-focused digital experiences by understanding user needs, mapping journeys and solving usability challenges.</p></div>
+<div class="sc"><div class="ico slot sm" title="assets/icon-application.png"></div><h3>Mobile & App Design</h3><p>I create mobile and web apps experiences with intuitive navigation, structured layouts and thoughtful interactions.</p></div>
+<div class="sc"><div class="ico slot sm" title="assets/icon-website.png"></div><h3>Responsive Web Design</h3><p>I design responsive websites that balance visual appeal with clear information. Each layout is built engage visitors and guide them towards action.</p></div>
+<div class="sc"><div class="ico slot sm" title="assets/icon-designsystem.png"></div><h3>Design Systems</h3><p>I build consistent design systems with reusable components, typography, colours and spacing guidelines.</p></div>
+<div class="sc"><div class="ico slot sm" title="assets/icon-wireframing.png"></div><h3>Wireframing Prototyping</h3><p>I turn early ideas into structured wireframes and interactive prototypes. This helps define user journeys, before moving into detailed design.</p></div>
+<div class="sc"><div class="ico slot sm" title="assets/icon-uidesign.png"></div><h3>UI Design</h3><p>I craft detailed interfaces with thoughtful typography, spacing and colour. Every element is designed with consistency and clarity.</p></div>
+</div></div></section>
+
+<section id="about"><div class="w ab">
+<div class="disc"><div class="slot" data-asset="assets/about-portrait.png"></div>
+<span class="pill o" style="left:30%;top:78%;transform:rotate(-12deg)">Wireframe Design</span><span class="pill" style="left:49%;top:73%;transform:rotate(5deg)">Interactive Design</span><span class="pill" style="left:38%;top:83%;transform:rotate(-9deg)">Problem Solving</span><span class="pill" style="left:15%;top:88%;transform:rotate(7deg)">Design System</span><span class="pill o" style="left:42%;top:90%;transform:none">Personas</span><span class="pill d" style="left:60%;top:87%;transform:rotate(-14deg)">Empathy</span><span class="pill" style="left:27%;top:96%;transform:rotate(-3deg)">Usability Testing</span></div>
+<div><span class="lbl">About Me</span>
+<h2>Who is <span class="ac">Wajeeha Zahid?</span></h2>
+<p>Hi, I’m Wajeeha Zahid, a UI/UX Designer based in Peshawar, Pakistan with a Computer Science background. I started out writing code, and along the way I realized what I enjoy most is making technology feel simple, clear, and human.</p>
+<p>I design mobile apps, web landing pages, admin dashboards, and social media visuals, always starting with the person using the product. I’m also curious about how AI can make digital experiences smarter..</p>
+<a class="btn" data-link="resume" href="#contact">Explore my CV ↗</a></div>
+</div></section>
+
+<section class="c"><div class="w">
+<span class="lbl s">My Favourite Tools</span>
+<h2 style="margin-top:44px"><span class="ac">Explore the Tools</span><br>Behind my Designs</h2>
+<div class="tg">
+<div class="tool"><div class="ico slot sm" title="assets/tool-figma.png"></div>Figma</div>
+<div class="tool"><div class="ico slot sm" title="assets/tool-illustrator.png"></div>Illustrator</div>
+<div class="tool"><div class="ico slot sm" title="assets/tool-canva.png"></div>Canva</div>
+</div></div></section>
+<div class="strip" aria-hidden="true"><div class="mq"></div></div>
+
+<section id="work"><div class="w">
+<div class="hd"><div><span class="lbl s">My Portfolio</span><h2 style="margin-top:30px;font-size:28px">Let’s have a look<br>at my <span class="ac">UI/UX Projects</span></h2></div><a class="btn s" data-link="behance" href="#work" style="margin-bottom:56px">View all Projects ↗</a></div>
+<div class="pj" data-link="premier"><div class="slot" data-asset="assets/project-premier-vehicles.png"></div><div><span class="tag">UI UX Design</span><span class="tag">Website Design</span><span class="tag">Mobile App Design</span><h3>The Premier Vehicles – All-in-one Marketplace for Cars, Bikes &amp; Autoparts</h3><p>I designed the customer experience, the vendor dashboards and the mobile app as one connected system.</p><a class="go" href="#work" aria-label="Open project">↗</a></div></div>
+<div class="pj r" data-link="wasf"><div class="slot" data-asset="assets/project-wasf.png"></div><div><span class="tag">UI UX Design</span><span class="tag">Website Design</span><span class="tag">Dashboard</span><h3>WASF Company – Law Firm</h3><p>A Website Designed for a modern legal practice that provides specialized and integrated legal services to businesses and individual client.</p><a class="go" href="#work" aria-label="Open project">↗</a></div></div>
+</div></section>
+
+<section style="padding-top:20px"><div class="w">
+<div class="hd"><div><span class="lbl s">More Design Work</span><h2 style="margin-top:30px;font-size:28px">Social Media Posts &amp;<br><span class="ac">Youtube Thumbnails</span></h2></div><a class="btn s" data-link="behance" href="#work" style="margin-bottom:56px">View All On Behance ↗</a></div>
+<div class="two">
+<div class="po" data-link="lumiq"><div class="slot" data-asset="assets/social-lumiq.png"></div><span class="tag">Social Media</span><span class="tag">Posts Design</span><span class="tag">Logo Design</span><div class="f">Lumiq AI Social Media<a class="go" href="#work" aria-label="Open">↗</a></div></div>
+<div class="po" data-link="youtube"><div class="slot" data-asset="assets/social-youtube-thumbnails.png"></div><span class="tag">Social Media</span><span class="tag">Thumbnail Design</span><span class="tag">All Niche</span><div class="f">Youtube Thumbnails<a class="go" href="#work" aria-label="Open">↗</a></div></div>
+</div></div></section>
+
+<section class="c"><div class="w">
+<span class="lbl s">Education &amp; Work</span>
+<h2 style="margin-top:34px;font-size:32px">My <span class="ac">Academic &amp;<br>Professional</span> Journey</h2>
+<div class="ej" style="text-align:left">
+<div class="ec"><div class="h"><div class="slot sm" title="assets/icon-education.png"></div>Education</div><div class="b">Graduation<b>Bachelor in Computer Sciences</b>Islamia University Peshawar, Pakistan<br><em>2021 - 2025</em></div></div>
+<div class="ec"><div class="h"><div class="slot sm" title="assets/icon-work.png"></div>Work Experience</div><div class="b"><b>ITec Experts Pvt Ltd</b>Jr. UI UX Designer<br><em>2025 - Present</em></div></div>
+</div></div></section>
+
+<section style="padding-top:20px"><div class="w">
+<span class="lbl s">Reviews &amp; Recommendations</span>
+<h2 style="margin-top:30px;font-size:30px">Notes left on the <span class="ac">Board</span></h2>
+<div class="bd">
+<div class="nt y">“ I’ve had the pleasure of working with Wajeeha as a colleague. She is professional &amp; willing to collaborate &amp; support her team members. Her passion for creating user experiences truly sets her apart.”<b>Urooj Akbar</b><small>Design Team in Peshawar, Pakistan</small></div>
+<div class="nt g"></div><div class="nt b"></div><div class="nt p"></div><div class="nt g"></div>
+</div></div></section>
+
+<section class="c" id="contact"><div class="w">
+<span class="lbl s">Contact</span>
+<h2 style="margin-top:30px;font-size:30px">Let’s Talk for your next Project</h2>
+<div class="ct" style="text-align:left">
+<a class="cc" data-link="email" href="#contact"><div class="slot sm" title="assets/icon-gmail.png"></div>Email Me ↗</a>
+<a class="cc" data-link="linkedin" href="#contact"><div class="slot sm" title="assets/icon-linkedin.png"></div>LinkedIn Me ↗</a>
+<a class="cc" data-link="behance" href="#contact"><div class="slot sm" title="assets/icon-behance.png"></div>See my work ↗</a>
+</div></div></section>
+</main>
+<footer class="ft"><div class="w">© 2026 Wajeeha Zahid · UI/UX &amp; Visual Designer · Pakistan, Available worldwide</div></footer>
+
+<script>
+var t=["UX Research","Branding","Prototyping","Design Systems","Interaction Design","Wireframing"],h="";
+for(var k=0;k<4;k++)t.forEach(function(x){h+="<span>"+x+"</span><span>✦</span>"});
+document.querySelectorAll(".mq").forEach(function(e){e.innerHTML=h});
+(function(){var r=document.documentElement,b=document.getElementById("theme");
+function paint(){var l=r.dataset.theme==="light";b.textContent=l?"\u263E":"\u263C";b.setAttribute("aria-pressed",l);b.setAttribute("aria-label",l?"Switch to dark theme":"Switch to light theme")}
+if(!r.dataset.theme)r.dataset.theme="dark";paint();
+b.onclick=function(){r.dataset.theme=r.dataset.theme==="light"?"dark":"light";paint();try{localStorage.setItem("theme",r.dataset.theme)}catch(e){}}})();
+</script>
+<script>
+/* Drop images into /assets using the names in ASSET-NAMES.txt. png, jpg, jpeg, webp, svg or avif all work. */
+(function(){var ex=["png","jpg","jpeg","webp","svg","avif"];
+document.querySelectorAll(".slot").forEach(function(s){
+var p=s.getAttribute("data-asset")||s.getAttribute("title");if(!p)return;
+var b=p.replace(/\.[a-z]+$/i,""),i=0,n=b.split("/").pop().replace(/-/g," ");
+(function t(){if(i>=ex.length)return;var m=new Image();
+m.onload=function(){s.classList.add("has");s.removeAttribute("title");s.appendChild(m)};
+m.onerror=function(){i++;t()};m.alt=s.classList.contains("sm")?"":n;m.src=b+"."+ex[i]})();});})();
+</script>
+<script>
+/* EDIT YOUR LINKS HERE */
+var LINKS={
+resume:"https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing",
+behance:"https://www.behance.net/wajeehazahid4",
+premier:"https://www.behance.net/gallery/257978735/Premier-Vehicles-Automotive-Marketplace-UIUX-Design",
+wasf:"https://www.behance.net/gallery/258773999/Law-Firm-Website-UIUX-Design",
+lumiq:"https://www.behance.net/gallery/248446751/Social-Media-Kit-for-AI-Startups",
+youtube:"https://www.behance.net/gallery/253875055/YouTube-Thumbnail-Designs",
+linkedin:"https://www.linkedin.com/in/wajeeha-zahid-a101a422a/",
+email:"mailto:wajeehazahid97@gmail.com"};
+document.querySelectorAll("[data-link]").forEach(function(e){var u=LINKS[e.dataset.link];if(!u)return;
+var a=e.tagName==="A"?e:e.querySelector(".go");
+if(a){a.href=u;if(u.indexOf("mailto:")!==0){a.target="_blank";a.rel="noopener"}}
+if(e.tagName!=="A")e.addEventListener("click",function(ev){if(!ev.target.closest("a"))window.open(u,"_blank","noopener")})});
+/* header */
+var nav=document.getElementById("nav"),ul=document.getElementById("links"),bt=document.getElementById("menu"),pg=document.getElementById("prog");
+function onScroll(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle("scrolled",y>40);pg.style.width=(h>0?y/h*100:0)+"%"}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+bt.onclick=function(){var o=ul.classList.toggle("open");bt.setAttribute("aria-expanded",o)};
+ul.addEventListener("click",function(e){if(e.target.closest("a")){ul.classList.remove("open");bt.setAttribute("aria-expanded","false")}});
+var L={};ul.querySelectorAll("a").forEach(function(a){L[a.getAttribute("href").slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting||!L[e.target.id])return;
+for(var k in L){L[k].classList.remove("active");L[k].removeAttribute("aria-current")}
+L[e.target.id].classList.add("active");L[e.target.id].setAttribute("aria-current","true")})},{rootMargin:"-45% 0px -50% 0px"});
+Object.keys(L).forEach(function(i){var el=document.getElementById(i);if(el)io.observe(el)});
+</script>
+</body>
+</html>
