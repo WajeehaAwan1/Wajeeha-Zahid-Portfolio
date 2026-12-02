@@ -1,0 +1,19 @@
+{
+  "name": "wajeeha-zahid-portfolio",
+  "version": "1.0.0",
+  "description": "Wajeeha Zahid Portfolio Website",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Build complete'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "portfolio"
+  ],
+  "author": "Wajeeha Zahid",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
